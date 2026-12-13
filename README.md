@@ -4,8 +4,12 @@
   <h1>Arc</h1>
 
   <p>
-    <strong>Arc is a simple math library made with C++20.</strong><br />
-    A from-scratch learning project built to understand mathematics deeply through clean, modern C++.
+    <strong>Arc is a simple math library made with C++20.
+  <p>
+    <img src="https://img.shields.io/badge/C%2B%2B-20-00599C?style=flat-square" alt="C++20" />
+    <img src="https://img.shields.io/badge/CMake-3.20%2B-064F8C?style=flat-square" alt="CMake 3.20+" />
+    <img src="https://img.shields.io/badge/Dependencies-None-5586A4?style=flat-square" alt="Dependencies: None" />
+    <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-8c8c8c?style=flat-square" alt="Platform: Windows | Linux | macOS" />
   </p>
 
   <p>
