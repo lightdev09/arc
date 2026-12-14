@@ -21,7 +21,7 @@
 
 ## About
 
-Arc is a personal C++20 math library written from scratch with zero external dependencies. The goal is to build intuition for core mathematical concepts by implementing them directly in code.
+Arc is a personal C++20 math library written entirely from scratch with zero external dependencies, no internal or external not even cmath is used in this library, every little thing is implemented purely from scratch. The goal is to build better understanding for core mathematical concepts by implementing them directly in code.
 
 ## Progress
 
