@@ -1,13 +1,14 @@
 #pragma once
 #include "constants.hpp"
+#include <limits>
 
 namespace arc {
 
     template<detail::floating_point T>
     constexpr T fmod(T x, T y)
     {
-        if(y == T(0)) return T(0)/T(0); // division by zero
-        if(x-x != T(0)) return T(0)/T(0); //infinity
+        if(y == T(0) || y != y) return std::numeric_limits<T>::quiet_NaN(); // division by zero or NaN
+        if(x != x || x == std::numeric_limits<T>::infinity() || x == -std::numeric_limits<T>::infinity()) return std::numeric_limits<T>::quiet_NaN(); // NaN or infinity
         bool negative = x<0;
         x = x < 0 ? -x : x;
         y = y < 0 ? -y : y;
@@ -27,7 +28,7 @@ namespace arc {
     template<detail::floating_point T>
     constexpr T sqrt(T x)
     {
-        if(x < 0) return T(-1);
+        if(x < 0) return std::numeric_limits<T>::quiet_NaN();
 
         if (x == 0 || x == 1) {
             return static_cast<T>(x);
