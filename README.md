@@ -27,7 +27,7 @@ Arc is a personal C++20 math library written entirely from scratch with zero ext
 
 | Module | Focus Areas | Status |
 | :--- | :--- | :--- |
-| **Linear Algebra** | Vectors, matrices, transforms, dot/cross products, decompositions | In Progress |
+| **Linear Algebra** | Vectors, matrices, transforms, dot and cross products, decompositions | In Progress |
 | **Geometry** | Points, lines, planes, intersections, bounding volumes, distances | Planned |
 | **Calculus** | Numerical derivatives, integrals, root finding, differential equations | Planned |
 | **Motion** | Kinematics, easing, springs, velocity/acceleration integration | Planned |
