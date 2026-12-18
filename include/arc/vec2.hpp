@@ -83,6 +83,7 @@ class Vec2
     {
         return x*other.x + y*other.y;
     }
+    
     constexpr Vec2<T> normalized()const
     {   
         T len = magnitude();
