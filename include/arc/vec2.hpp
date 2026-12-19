@@ -106,7 +106,6 @@ class Vec2
     {
         T dx = (other.x - x);
         T dy =  (other.y - y);
-
         T dx2 = dx *dx;
         T dy2 = dy*dy;
         return dx2 + dy2;
@@ -119,6 +118,7 @@ class Vec2
         return {s*other.x, s*other.y};
     }
 
+    // Aliases 
     using Vec2f = Vec2<float>;
     using Vec2d = Vec2<double>;
     using Vec2i = Vec2<int>;
