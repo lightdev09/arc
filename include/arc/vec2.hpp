@@ -99,7 +99,6 @@ class Vec2
 
         T dx2 = dx *dx;
         T dy2 = dy*dy;
-
         return sqrt(dx2+dy2);
     }
     constexpr T distSquare(const Vec2<T>& other)const
