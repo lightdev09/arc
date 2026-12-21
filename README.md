@@ -70,7 +70,13 @@ arc/
 │   └── handcoded.svg
 ├── include/
 │   └── arc/
-│       └── arc.hpp
+│       ├── arc.hpp
+│       ├── common.hpp
+│       ├── constants.hpp
+│       ├── logarithm.hpp
+│       ├── trigonometry.hpp
+│       ├── vec2.hpp
+│       └── vec3.hpp
 ├── src/
 │   └── arc.cpp
 ├── .clangd
