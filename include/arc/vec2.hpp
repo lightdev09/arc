@@ -40,7 +40,7 @@ class Vec2
         return false;
     }
 
-    // compound assignment
+    // compound assignments
 
     constexpr Vec2<T>& operator+= (const Vec2<T>& other)
     {
